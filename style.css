@@ -1,0 +1,29 @@
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+/* İstenen renk düzenlemeleri */
+#giris.bg-primary {
+    background-color: #7b263f !important;
+}
+
+#projeler .project-icon {
+    background-color: #f6dce5;
+    color: #a34d6b;
+}
+
+#projeler .btn-project {
+    background-color: #d99ab1;
+    border-color: #d99ab1;
+    color: #ffffff;
+}
+
+#projeler .btn-project:hover {
+    background-color: #c77f9a;
+    border-color: #c77f9a;
+    color: #ffffff;
+}

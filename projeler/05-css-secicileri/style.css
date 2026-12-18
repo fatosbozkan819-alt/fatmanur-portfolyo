@@ -1,0 +1,36 @@
+/* Etiket seçici */
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+}
+
+/* h1 kırmızı ve ortalı */
+h1 {
+    color: red;
+    text-align: center;
+}
+
+
+h2, h3, h4, h5, h6 {
+    color: blue;
+    
+}
+
+/* Class seçici */
+.kutu {
+    background-color: white;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* ID seçici */
+#son {
+    color: purple;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* Alt öğe seçici */
+.kutu p {
+    color: green;
+}

@@ -1,0 +1,5 @@
+Portfolyoyu açmak için bu klasördeki index.html dosyasına çift tıklayın veya VS Code Live Server ile açın.
+
+Projeler klasöründe 13 çalışma gönderdiğiniz sırayla ayrı klasörlerde bulunur. Her kart ilgili projenin index.html dosyasına gider. CSS, JavaScript ve görsel dosyaları ilgili proje klasörlerine yerleştirilmiştir.
+
+Bootstrap kullanan sayfalar CDN ile çalıştığından internet bağlantısı gerekir.
